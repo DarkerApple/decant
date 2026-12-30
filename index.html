@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Decant for Mac</title>
+<meta name="claude:search" content="Website for Decant, a free Mac app that finds the Windows Steam games you own, picks the right graphics engine and starts them. Features, measured start times, virus scan result, step-by-step installation guide, limits and questions, in seven languages.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Decant finds the Windows Steam games you already own, picks the right graphics engine for each one and starts them on your Mac. Free and open source.">
+<meta name="theme-color" content="#7FE3C8">
+<meta property="og:title" content="Decant for Mac">
+<meta property="og:description" content="Play your Windows games on your Mac. Free and open source.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://darkerapple.github.io/decant/">
+<meta property="og:image" content="https://darkerapple.github.io/decant/images/en/page.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://darkerapple.github.io/decant/">
+<link rel="icon" type="image/png" href="images/icon-64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@500;700;800&family=Wix+Madefor+Text:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#main" data-t="skip">Skip to the content</a>
+
+<header class="hero">
+  <div class="wrap bar">
+    <a class="brand" href="#top" id="top"><img src="images/icon-128.png" alt="" width="36" height="36"><span>Decant</span></a>
+    <nav aria-label="Decant">
+      <a href="#features" data-t="nav_features">Features</a>
+      <a href="#speed" data-t="nav_speed">Speed</a>
+      <a href="#safety" data-t="nav_safety">Safety</a>
+      <a href="#install" data-t="nav_install">Install</a>
+      <a href="#questions" data-t="nav_questions">Questions</a>
+    </nav>
+    <label class="language">
+      <span class="sr" data-t="language">Language</span>
+      <select id="language">
+        <option value="en" lang="en">English</option>
+        <option value="es" lang="es">Español</option>
+        <option value="zh-Hans" lang="zh-Hans">简体中文</option>
+        <option value="zh-Hant" lang="zh-Hant">繁體中文</option>
+        <option value="ja" lang="ja">日本語</option>
+        <option value="ru" lang="ru">Русский</option>
+        <option value="ko" lang="ko">한국어</option>
+      </select>
+    </label>
+    <a class="button small" data-download href="Decant-1.0.0.dmg" download data-t="download">Download</a>
+  </div>
+
+  <div class="wrap pitch">
+    <h1 data-t="hero_title">Play your Windows games on your Mac</h1>
+    <div class="pitch-side">
+      <p class="lead" data-t="hero_lead">Decant finds the Steam games you already own, picks the right graphics engine for each one and starts them. You don't need Windows, and you don't need to know how any of it works.</p>
+      <div class="actions">
+        <a class="button" data-download href="Decant-1.0.0.dmg" download data-t="hero_button">Download for Mac</a>
+        <a class="quiet" href="#install" data-t="hero_guide">How to install it</a>
+      </div>
+      <p class="facts"><span data-t="hero_meta">Version 1.0.0, 9.2 MB. Free and open source.</span> <span data-t="hero_needs">Needs an Apple chip and macOS 15 or later.</span></p>
+    </div>
+  </div>
+
+  <div class="wrap stage">
+    <svg class="disc" viewBox="0 0 400 400" aria-hidden="true">
+      <circle cx="200" cy="200" r="198"/>
+      <path class="shine" d="M200 200 L392 152 A198 198 0 0 1 398 200 Z M200 200 L8 248 A198 198 0 0 1 2 200 Z"/>
+      <path class="shine soft" d="M200 200 L338 58 A198 198 0 0 1 383 124 Z M200 200 L62 342 A198 198 0 0 1 17 276 Z"/>
+      <circle class="line" cx="200" cy="200" r="150"/><circle class="line" cx="200" cy="200" r="112"/>
+      <circle class="hub" cx="200" cy="200" r="66"/><circle class="hole" cx="200" cy="200" r="24"/>
+    </svg>
+    <img class="window" data-pic="page" src="images/en/page.jpg" width="2000" height="1286" fetchpriority="high"
+         alt="Decant showing a game's page with its Play button, three presets and ratings" data-alt="hero_alt">
+  </div>
+</header>
+
+<main id="main">
+  <p class="wrap sample" data-t="sample">Shown with a sample library.</p>
+
+  <section class="wrap features" id="features">
+    <h2 data-t="features_title">Everything around the game, in one window</h2>
+
+    <article class="feature know">
+      <img data-pic="know" src="images/en/know.jpg" width="640" height="800" alt="" loading="lazy">
+      <div class="words">
+        <h3 data-t="f1_title">Know before you download</h3>
+        <p data-t="f1_text">Each game's page says whether it runs on a Mac, going by reports from other Mac players. Ratings from Steam, Metacritic and OpenCritic sit right below. If a game can't work, Play is gray and the page says why.</p>
+      </div>
+    </article>
+
+    <article class="feature presets">
+      <div class="words">
+        <h3 data-t="f2_title">Three presets to choose from</h3>
+        <p data-t="f2_text">Recommended picks the engine for you. Faster draws fewer pixels and enlarges the picture. More compatible is for games that crash. If you like settings, they're all still there.</p>
+      </div>
+      <img data-pic="presets" src="images/en/presets.jpg" width="1060" height="690" alt="" loading="lazy">
+    </article>
+  </section>
+
+  <section class="shop">
+    <div class="wrap words">
+      <h3 data-t="f3_title">Shop, friends and downloads</h3>
+      <p data-t="f3_text">Browse deals, find games like the ones you play, see which friends are online and follow a download with its speed and time left. You pay on Steam's own page, which opens inside Decant.</p>
+    </div>
+    <div class="shop-shot"><img data-pic="shop" src="images/en/shop.jpg" width="1768" height="1110" alt="" loading="lazy"></div>
+  </section>
+
+  <section class="wrap own">
+    <div class="words">
+      <h3 data-t="f4_title">Make it yours</h3>
+      <p data-t="f4_text">Choose a background, a font and an accent color. These are the ones in the app. Try them on this page.</p>
+    </div>
+    <div class="colors" role="group" data-label="f4_title" aria-label="Make it yours">
+      <button type="button" data-color="#7FE3C8" aria-pressed="true"><i></i><span data-t="c0">Mint</span></button>
+      <button type="button" data-color="#6CB8FF" aria-pressed="false"><i></i><span data-t="c1">Sky</span></button>
+      <button type="button" data-color="#B79CFF" aria-pressed="false"><i></i><span data-t="c2">Violet</span></button>
+      <button type="button" data-color="#FF8FA8" aria-pressed="false"><i></i><span data-t="c3">Rose</span></button>
+      <button type="button" data-color="#F0BD5A" aria-pressed="false"><i></i><span data-t="c4">Amber</span></button>
+      <button type="button" data-color="#B5E06A" aria-pressed="false"><i></i><span data-t="c5">Lime</span></button>
+      <button type="button" data-color="#C9CED6" aria-pressed="false"><i></i><span data-t="c6">Silver</span></button>
+    </div>
+  </section>
+
+  <section class="speed" id="speed">
+    <div class="wrap speed-in">
+      <div class="words">
+        <h2 data-t="speed_title">Less waiting, steadier frames</h2>
+        <p data-t="speed_text">Before a Windows game draws anything on a Mac, Steam, a translation layer and a graphics engine have to start. Decant gets them ready while you look at the game's page, and matches the game's pace to your screen.</p>
+        <button type="button" class="button ghost" id="race" data-t="speed_play">Watch it in real time</button>
+      </div>
+      <div class="chart">
+        <ul class="key">
+          <li class="k-old" data-t="speed_without">Earlier test version</li>
+          <li class="k-new" data-t="speed_with">Decant 1.0.0</li>
+        </ul>
+        <div class="group">
+          <h3 data-t="speed_open">From Play until the game opens</h3>
+          <div class="row old" data-seconds="24.3"><span class="track"><i style="--w:61.2%"></i></span><b></b></div>
+          <div class="row new" data-seconds="8.6"><span class="track"><i style="--w:21.7%"></i></span><b></b></div>
+        </div>
+        <div class="group">
+          <h3 data-t="speed_picture">From Play until the first picture</h3>
+          <div class="row old" data-seconds="39.7"><span class="track"><i style="--w:100%"></i></span><b></b></div>
+          <div class="row new" data-seconds="20.1"><span class="track"><i style="--w:50.6%"></i></span><b></b></div>
+        </div>
+        <div class="group repeats">
+          <h3 data-t="speed_repeats">Repeated frames per minute</h3>
+          <p><span class="was">60–120</span><svg viewBox="0 0 40 16" aria-hidden="true"><path d="M1 8h36M30 1l7 7-7 7"/></svg><strong>0</strong></p>
+        </div>
+      </div>
+      <p class="note" data-t="speed_note">Measured on December 30, 2026 with one Unreal Engine game at its title screen, on a Mac with an A18 Pro chip and 8 GB of memory. The first 15 seconds after loading were still uneven. Other games and Macs will differ.</p>
+    </div>
+  </section>
+
+  <section class="wrap safety" id="safety">
+    <div class="safety-head">
+      <h2 data-t="safe_title">Check it before you trust it</h2>
+      <p data-t="safe_text">Decant isn't registered with Apple yet, so your Mac warns you the first time. That's a fair warning. Here is what you can check yourself.</p>
+    </div>
+    <figure class="scan">
+      <figcaption>
+        <h3 data-t="scan_title">Virus scan</h3>
+        <p id="scan-result"></p>
+        <a id="scan-link" target="_blank" rel="noopener" data-t="scan_link">Open the full report</a>
+      </figcaption>
+      <img id="scan-picture" src="images/scan.jpg" width="1279" height="859" alt="VirusTotal's report on the Decant installer" data-alt="scan_alt" loading="lazy">
+    </figure>
+    <div class="sum">
+      <h3 data-t="sum_title">The same file</h3>
+      <p data-t="sum_text">This is the fingerprint (SHA-256) of the scanned file. If yours shows the same, nobody has changed it. In Terminal:</p>
+      <div class="command"><code>shasum -a 256 ~/Downloads/Decant-1.0.0.dmg</code><button type="button" id="copy" data-t="copy">Copy</button></div>
+      <code class="hash" id="hash"></code>
+    </div>
+    <dl class="plain">
+      <div><dt data-t="pass_title">Your password</dt><dd data-t="pass_text">You sign in on Steam's own page. Decant never sees your password and has no account of its own.</dd></div>
+      <div><dt data-t="net_title">What it downloads</dt><dd data-t="net_text">A Windows engine of 480 MB from the Whisky project on GitHub, Steam itself from Valve, and facts about games from Steam, Wikidata and AppleGamingWiki.</dd></div>
+      <div><dt data-t="src_title">The source code</dt><dd><span data-t="src_text">Every line comes with each version, so anyone can read or build it.</span> <a data-download href="Decant-1.0.0-source.zip" download data-t="src_link">Download the source</a></dd></div>
+    </dl>
+  </section>
+
+  <section class="install" id="install">
+    <div class="wrap">
+      <div class="install-head">
+        <div class="words">
+          <h2 data-t="install_title">Installing Decant</h2>
+          <p data-t="install_text">Five steps. Tick them off as you go, and this page remembers where you are.</p>
+        </div>
+        <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0" id="progress">
+          <svg viewBox="0 0 120 120" aria-hidden="true"><circle class="rail" cx="60" cy="60" r="50"/><circle class="fill" id="ring" cx="60" cy="60" r="50" pathLength="100"/><circle class="rim" cx="60" cy="60" r="18"/><circle class="dot" cx="60" cy="60" r="6"/></svg>
+          <p id="progress-text" aria-live="polite">0 of 5 steps done</p>
+        </div>
+      </div>
+
+      <ol class="steps" id="steps">
+        <li>
+          <button type="button" class="tick" aria-expanded="true"><i></i><span data-t="s1_title">Download the disk image</span></button>
+          <div class="body">
+            <div class="says"><p data-t="s1_text">It's called Decant-1.0.0.dmg, is 9.2 MB and lands in your Downloads folder.</p>
+              <div class="actions"><a class="button" data-download href="Decant-1.0.0.dmg" download data-t="hero_button">Download for Mac</a><button type="button" class="next" data-t="step_done">Done, next step</button></div></div>
+            <div class="shows file" aria-hidden="true"><div class="dmg"><img src="images/icon-128.png" alt="" width="72" height="72"></div><span>Decant-1.0.0.dmg</span></div>
+          </div>
+        </li>
+        <li>
+          <button type="button" class="tick" aria-expanded="false"><i></i><span data-t="s2_title">Drag Decant into Applications</span></button>
+          <div class="body">
+            <div class="says"><p data-t="s2_text">Open the disk image and drag the disc onto the folder next to it.</p><button type="button" class="next" data-t="step_done">Done, next step</button></div>
+            <div class="shows drag" aria-hidden="true">
+              <figure class="from"><img src="images/icon-256.png" alt="" width="104" height="104"></figure>
+              <svg class="arrow" viewBox="0 0 80 24"><path d="M2 12h72M64 3l10 9-10 9"/></svg>
+              <figure class="to"><svg viewBox="0 0 120 100"><path class="back" d="M8 20a8 8 0 0 1 8-8h28l10 11h50a8 8 0 0 1 8 8v52a8 8 0 0 1-8 8H16a8 8 0 0 1-8-8z"/><path class="front" d="M8 38h104v45a8 8 0 0 1-8 8H16a8 8 0 0 1-8-8z"/><path class="mark" d="M60 50 46 77M60 50l14 27M50 68h20"/></svg></figure>
+            </div>
+          </div>
+        </li>
+        <li>
+          <button type="button" class="tick" aria-expanded="false"><i></i><span data-t="s3_title">Let macOS open it</span></button>
+          <div class="body">
+            <div class="says"><p data-t="s3_text">Open Decant and choose Done in the warning. Then open System Settings, go to Privacy &amp; Security, scroll down and choose Open Anyway. You only do this once.</p><button type="button" class="next" data-t="step_done">Done, next step</button></div>
+            <figure class="shows mac"><div class="panel"><strong data-t="mac_privacy">Privacy &amp; Security</strong><div class="line-item"><span data-t="mac_blocked">“Decant” was blocked to protect your Mac.</span><em data-t="mac_open">Open Anyway</em></div></div><figcaption data-t="mac_note">A drawing of the macOS setting</figcaption></figure>
+          </div>
+        </li>
+        <li>
+          <button type="button" class="tick" aria-expanded="false"><i></i><span data-t="s4_title">Set up Decant</span></button>
+          <div class="body">
+            <div class="says"><p data-t="s4_text">One button. It downloads the part that runs Windows programs: 480 MB, with 3 GB of free space needed while it works. If it stops, it goes on from the same place.</p><button type="button" class="next" data-t="step_done">Done, next step</button></div>
+            <img class="shows" data-pic="setup" src="images/en/setup.jpg" width="1120" height="900" alt="" loading="lazy">
+          </div>
+        </li>
+        <li>
+          <button type="button" class="tick" aria-expanded="false"><i></i><span data-t="s5_title">Sign in to Steam and play</span></button>
+          <div class="body">
+            <div class="says"><p data-t="s5_text">Sign in once on Steam's own page. Your games show up in the library. Pick one and press Play.</p><button type="button" class="next" data-t="step_last">Finished</button></div>
+            <img class="shows" data-pic="library" src="images/en/library.jpg" width="1500" height="964" alt="" loading="lazy">
+          </div>
+        </li>
+      </ol>
+      <p class="finished" id="finished" hidden><span data-t="all_done">That's everything. Have fun!</span> <button type="button" id="again" data-t="step_again">Start over</button></p>
+    </div>
+  </section>
+
+  <section class="wrap answers" id="questions">
+    <div class="limits">
+      <h2 data-t="limits_title">What Decant can't do</h2>
+      <ul>
+        <li data-t="l1">Games whose anti-cheat only works on Windows, such as those with BattlEye, don't run.</li>
+        <li data-t="l2">It doesn't get around copy protection. You need your own Steam account and your own games.</li>
+        <li data-t="l3">It doesn't run on Macs with an Intel chip.</li>
+        <li data-t="l4">A big game can need more memory than your Mac has. Decant says so before you download it.</li>
+      </ul>
+    </div>
+    <div class="faq">
+      <h2 data-t="faq_title">Questions</h2>
+      <details open><summary data-t="q1">Is it really free?</summary><p data-t="a1"></p></details>
+      <details><summary data-t="q2">How can a Mac run Windows games?</summary><p data-t="a2"></p></details>
+      <details><summary data-t="q3">What about DirectX 12 games?</summary><p data-t="a3"></p></details>
+      <details><summary data-t="q4">Can I play games that aren't from Steam?</summary><p data-t="a4"></p></details>
+      <details><summary data-t="q5">How do I remove it?</summary><p data-t="a5"></p></details>
+    </div>
+  </section>
+
+  <section class="end">
+    <div class="wrap">
+      <h2 data-t="end_title">Get Decant</h2>
+      <a class="button" data-download href="Decant-1.0.0.dmg" download data-t="hero_button">Download for Mac</a>
+      <p class="facts"><span data-t="hero_meta">Version 1.0.0, 9.2 MB. Free and open source.</span> <span data-t="hero_needs">Needs an Apple chip and macOS 15 or later.</span></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="images/icon-128.png" alt="" width="30" height="30"><span>Decant</span></a>
+    <div>
+      <p data-t="credits"></p>
+      <p data-t="legal"></p>
+    </div>
+  </div>
+</footer>
+<p class="toast" id="toast" role="status" hidden></p>
+<script src="js/texts.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
