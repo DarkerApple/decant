@@ -14,7 +14,8 @@
 }
 :lang(zh-Hant) { --display: "Wix Madefor Display", "PingFang TC", "Noto Sans CJK TC", sans-serif; --body: "Wix Madefor Text", "PingFang TC", "Noto Sans CJK TC", sans-serif; }
 :lang(ja) { --display: "Wix Madefor Display", "Hiragino Sans", "Noto Sans CJK JP", sans-serif; --body: "Wix Madefor Text", "Hiragino Sans", "Noto Sans CJK JP", sans-serif; }
-:lang(ko) { --display: "Wix Madefor Display", "Apple SD Gothic Neo", "Noto Sans CJK KR", sans-serif; --body: "Wix Madefor Text", "Apple SD Gothic Neo", "Noto Sans CJK KR", sans-serif; word-break: keep-all; overflow-wrap: anywhere; }
+:lang(ko) { --display: "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", "Noto Sans CJK KR", sans-serif; --body: var(--display); word-break: keep-all; overflow-wrap: anywhere; }
+body:lang(ko) { line-height: 1.65; letter-spacing: -.012em; }
 * { box-sizing: border-box; margin: 0; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 body { background: var(--paper); color: var(--text); font: 400 17px/1.55 var(--body); overflow-x: clip; }
@@ -29,6 +30,7 @@ h2 { font-size: clamp(2rem, 4vw, 3.3rem); font-weight: 800; line-height: 1.06; l
 h3 { font-size: clamp(1.45rem, 2.3vw, 2rem); font-weight: 700; line-height: 1.15; letter-spacing: -.018em; }
 :is(:lang(zh-Hans), :lang(zh-Hant), :lang(ja), :lang(ko)):is(h1, h2, h3) { letter-spacing: -.01em; line-height: 1.2; }
 :is(:lang(ja), :lang(zh-Hans), :lang(zh-Hant)):is(h1, h2, h3) { word-break: auto-phrase; }
+:lang(ko):is(h1, h2, h3) { letter-spacing: -.03em; line-height: 1.24; }
 h1:is(:lang(ja), :lang(zh-Hans), :lang(zh-Hant), :lang(ko)) { font-size: clamp(2.4rem, 5.2vw, 4.7rem); line-height: 1.14; }
 h1:lang(ru), h1:lang(es) { font-size: clamp(2.3rem, 5.2vw, 4.6rem); line-height: 1.03; }
 p { text-wrap: pretty; }

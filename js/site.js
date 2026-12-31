@@ -26,8 +26,18 @@
   const text = (key, values = {}) =>
     (TEXTS[language][key] ?? TEXTS.en[key] ?? "").replace(/\{(\w+)\}/g, (_, name) => values[name] ?? "");
 
+  // Pretendard, for Korean only: its files come in small parts, as the page needs them.
+  function loadKoreanFont() {
+    if (by("korean-font")) return;
+    document.head.append(Object.assign(document.createElement("link"), {
+      id: "korean-font", rel: "stylesheet",
+      href: "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css",
+    }));
+  }
+
   function speak() {
     root.lang = language;
+    if (language === "ko") loadKoreanFont();
     by("language").value = language;
     document.title = text("page_title");
     all("[data-t]").forEach((el) => { el.textContent = text(el.dataset.t); });
